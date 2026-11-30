@@ -1,0 +1,221 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BlindSpot | Seguridad inteligente</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #07111f;
+            color: white;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 22px 8%;
+            border-bottom: 1px solid #18334b;
+        }
+
+        .logo {
+            color: #38d9ff;
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: #cbd5e1;
+            text-decoration: none;
+            margin-left: 25px;
+        }
+
+        .hero {
+            min-height: 75vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 50px 20px;
+            background: radial-gradient(circle, #12334b, #07111f 65%);
+        }
+
+        .hero h1 {
+            font-size: 55px;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 span {
+            color: #38d9ff;
+        }
+
+        .hero p {
+            max-width: 650px;
+            color: #b8c7d9;
+            line-height: 1.7;
+            font-size: 17px;
+        }
+
+        .boton {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 15px 30px;
+            background: #16bde5;
+            color: #04111d;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 8px;
+        }
+
+        .boton:hover {
+            background: #69e4ff;
+        }
+
+        section {
+            padding: 65px 8%;
+            text-align: center;
+        }
+
+        section h2 {
+            font-size: 30px;
+            margin-bottom: 20px;
+            color: #38d9ff;
+        }
+
+        .descripcion {
+            color: #b8c7d9;
+            line-height: 1.7;
+            max-width: 750px;
+            margin: auto;
+        }
+
+        .funciones {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+            margin-top: 35px;
+        }
+
+        .tarjeta {
+            background: #101f31;
+            border: 1px solid #1b3c55;
+            border-radius: 12px;
+            padding: 28px 20px;
+        }
+
+        .tarjeta h3 {
+            color: #38d9ff;
+            margin-bottom: 12px;
+        }
+
+        .tarjeta p {
+            color: #b8c7d9;
+            line-height: 1.6;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            color: #8295a9;
+            border-top: 1px solid #18334b;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 0 8px;
+            }
+
+            .hero h1 {
+                font-size: 38px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">BLINDSPOT</div>
+
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#funciones">Funciones</a>
+            <a href="#descarga">Descargar</a>
+        </nav>
+    </header>
+
+    <div class="hero" id="inicio">
+        <h1>Tu seguridad, <span>más cerca.</span></h1>
+
+        <p>
+            BlindSpot es una aplicación móvil diseñada para ayudarte
+            a identificar zonas de riesgo, conocer ubicaciones de comisarías
+            y comunicar situaciones de peligro.
+        </p>
+
+        <a href="#descarga" class="boton">Conocer la aplicación</a>
+    </div>
+
+    <section id="funciones">
+        <h2>¿Qué ofrece BlindSpot?</h2>
+
+        <p class="descripcion">
+            Herramientas pensadas para mantenerte informado y ayudarte
+            a tomar mejores decisiones durante tus desplazamientos.
+        </p>
+
+        <div class="funciones">
+            <div class="tarjeta">
+                <h3>Mapa de seguridad</h3>
+                <p>Consulta ubicaciones y reportes de zonas de riesgo.</p>
+            </div>
+
+            <div class="tarjeta">
+                <h3>Botón SOS</h3>
+                <p>Accede rápidamente a la función de emergencia.</p>
+            </div>
+
+            <div class="tarjeta">
+                <h3>Reportes ciudadanos</h3>
+                <p>Registra situaciones de peligro para informar a otros usuarios.</p>
+            </div>
+
+            <div class="tarjeta">
+                <h3>Comisarías</h3>
+                <p>Visualiza ubicaciones de dependencias policiales en el mapa.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="descarga">
+        <h2>Descubre BlindSpot</h2>
+
+        <p class="descripcion">
+            Próximamente podrás descargar la aplicación e instalarla
+            en tu dispositivo Android.
+        </p>
+
+        <a href="#" class="boton">Descarga próximamente</a>
+    </section>
+
+    <footer>
+        © 2026 BlindSpot | Proyecto tecnológico
+    </footer>
+
+</body>
+</html>
